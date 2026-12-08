@@ -1,0 +1,74 @@
+python
+java
+javascript
+typescript
+c++
+c#
+go
+rust
+sql
+postgresql
+mysql
+mongodb
+redis
+react
+next.js
+vue
+angular
+node.js
+express
+fastapi
+django
+flask
+spring boot
+html
+css
+tailwind
+rest api
+graphql
+docker
+kubernetes
+aws
+azure
+gcp
+terraform
+ci/cd
+git
+linux
+jenkins
+github actions
+machine learning
+deep learning
+nlp
+computer vision
+pytorch
+tensorflow
+scikit-learn
+pandas
+numpy
+spacy
+transformers
+hugging face
+sentence-transformers
+langchain
+llm
+data analysis
+data visualization
+tableau
+power bi
+spark
+airflow
+kafka
+mlops
+a/b testing
+statistics
+feature engineering
+xgboost
+agile
+scrum
+microservices
+unit testing
+pytest
+system design
+oauth
+jwt
